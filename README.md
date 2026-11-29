@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "As long as you are pure of heart, you speak the truth." — *Umar ibn Al-Khattāb (R.A)*
+> "Be Happy In The Moment, That'S Enough. Each Moment Is All We Need, Not More." — *Mother Teresa*
 <!-- QUOTE_END -->
