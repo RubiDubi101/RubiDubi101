@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Be Happy In The Moment, That'S Enough. Each Moment Is All We Need, Not More." — *Mother Teresa*
+> "Why are you so enchanted by this world, when a mine of gold lies within you?" — *Rumi*
 <!-- QUOTE_END -->
