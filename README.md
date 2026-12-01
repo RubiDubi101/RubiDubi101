@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Why are you so enchanted by this world, when a mine of gold lies within you?" — *Rumi*
+> "When The Solution Is Simple, God Is Answering." — *Albert Einstein*
 <!-- QUOTE_END -->
