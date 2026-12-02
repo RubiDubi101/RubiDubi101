@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "When The Solution Is Simple, God Is Answering." — *Albert Einstein*
+> "Stop acting so small. You are the universe in ecstatic motion." — *Rumi*
 <!-- QUOTE_END -->
