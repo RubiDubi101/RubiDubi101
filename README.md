@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Stop acting so small. You are the universe in ecstatic motion." — *Rumi*
+> "There is a way between voice and presence, where information flows. In disciplined silence it opens; with wandering talk it closes." — *Rumi*
 <!-- QUOTE_END -->
