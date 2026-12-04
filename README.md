@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "There is a way between voice and presence, where information flows. In disciplined silence it opens; with wandering talk it closes." — *Rumi*
+> "He who indulges in falsehood will find the paths of paradise shut to him." — *Abu Bakr (R.A)*
 <!-- QUOTE_END -->
