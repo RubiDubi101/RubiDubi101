@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "He who indulges in falsehood will find the paths of paradise shut to him." — *Abu Bakr (R.A)*
+> "A teacher should have a creative mind." — *Abdul Kalam*
 <!-- QUOTE_END -->
