@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "A teacher should have a creative mind." — *Abdul Kalam*
+> "When you see that any scholar loves the world, then his scholarship is in doubt." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
