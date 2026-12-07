@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "When you see that any scholar loves the world, then his scholarship is in doubt." — *Umar ibn Al-Khattāb (R.A)*
+> "This Is The First Convention Of The Space Age - Where A Candidate Can Promise The Moon And Mean It." — *David Brinkley*
 <!-- QUOTE_END -->
