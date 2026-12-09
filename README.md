@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "I am grateful for all my victories, but I am especially grateful for my losses, because they only made me work harder." — *Muhammad Ali*
+> "He Who Fears To Weep, Should Learn To Be Kind To Those Who Weep." — *Abu Bakr*
 <!-- QUOTE_END -->
