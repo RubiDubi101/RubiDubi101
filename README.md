@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "He Who Fears To Weep, Should Learn To Be Kind To Those Who Weep." — *Abu Bakr*
+> "Think Of All The Beauty Still Left Around You And Be Happy." — *Anne Frank*
 <!-- QUOTE_END -->
