@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Think Of All The Beauty Still Left Around You And Be Happy." — *Anne Frank*
+> "There is a King Who is aware of every Mask you put on." — *Rumi*
 <!-- QUOTE_END -->
