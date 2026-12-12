@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "There is a King Who is aware of every Mask you put on." — *Rumi*
+> "Fear the sins that you commit in secret, because the Witness of those sins is the Judge Himself!" — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
