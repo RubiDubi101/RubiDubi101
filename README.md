@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Fear the sins that you commit in secret, because the Witness of those sins is the Judge Himself!" — *Ali ibn Abi Talib (R.A)*
+> "I Love Sleep. My Life Has The Tendency To Fall Apart When I'M Awake, You Know?" — *Ernest Hemingway*
 <!-- QUOTE_END -->
