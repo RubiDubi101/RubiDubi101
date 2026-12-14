@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "I Love Sleep. My Life Has The Tendency To Fall Apart When I'M Awake, You Know?" — *Ernest Hemingway*
+> "Through love, all pain will turn to medicine." — *Rumi*
 <!-- QUOTE_END -->
