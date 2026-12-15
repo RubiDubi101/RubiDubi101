@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Through love, all pain will turn to medicine." — *Rumi*
+> "You Are Responsible For Your Life. You Can'T Keep Blaming Somebody Else For Your Dysfunction. Life Is Really About Moving On." — *Oprah Winfrey*
 <!-- QUOTE_END -->
