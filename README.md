@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Building capacity dissolves differences. It irons out inequalities." — *Abdul Kalam*
+> "No One Has Ever Become Poor By Giving." — *Anne Frank*
 <!-- QUOTE_END -->
