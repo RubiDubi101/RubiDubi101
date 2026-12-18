@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "No One Has Ever Become Poor By Giving." — *Anne Frank*
+> "Blessed is he whose own faults keep him from seeing the faults of others." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
