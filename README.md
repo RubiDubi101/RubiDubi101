@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Blessed is he whose own faults keep him from seeing the faults of others." — *Ali ibn Abi Talib (R.A)*
+> "Be Faithful In Small Things Because It Is In Them That Your Strength Lies." — *Mother Teresa*
 <!-- QUOTE_END -->
