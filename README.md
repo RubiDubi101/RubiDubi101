@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Be Faithful In Small Things Because It Is In Them That Your Strength Lies." — *Mother Teresa*
+> "He who is greedy is disgraced; he who discloses his hardship will always be humiliated; he who has no control over his tongue will often have to face discomfort." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
