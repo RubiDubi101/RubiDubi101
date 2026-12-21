@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "He who is greedy is disgraced; he who discloses his hardship will always be humiliated; he who has no control over his tongue will often have to face discomfort." — *Ali ibn Abi Talib (R.A)*
+> "If you want to control other people, first control yourself." — *Abu Bakr (R.A)*
 <!-- QUOTE_END -->
