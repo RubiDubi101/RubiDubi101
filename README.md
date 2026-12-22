@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "If you want to control other people, first control yourself." — *Abu Bakr (R.A)*
+> "The People Themselves, And Not Their Servants, Can Safely Reverse Their Own Deliberate Decisions." — *Abraham Lincoln*
 <!-- QUOTE_END -->
