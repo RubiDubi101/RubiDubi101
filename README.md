@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "The People Themselves, And Not Their Servants, Can Safely Reverse Their Own Deliberate Decisions." — *Abraham Lincoln*
+> "You were born with potential. You were born with goodness and trust. You were born with ideals and dreams. You were born with greatness. You were born with wings. You are not meant for crawling, so don't. You have wings. Learn to use them and fly." — *Rumi*
 <!-- QUOTE_END -->
