@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Love Is Blind; Friendship Closes Its Eyes." — *Friedrich Nietzsche*
+> "Democracy Is When The Indigent, And Not The Men Of Property, Are The Rulers." — *Aristotle*
 <!-- QUOTE_END -->
