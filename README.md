@@ -53,5 +53,5 @@ Ruby's Personal Repo <3
 <pre>
 
 <!-- QUOTE_START -->
-> "Democracy Is When The Indigent, And Not The Men Of Property, Are The Rulers." — *Aristotle*
+> "At Twenty Years Of Age The Will Reigns; At Thirty, The Wit; And At Forty, The Judgment." — *Benjamin Franklin*
 <!-- QUOTE_END -->
